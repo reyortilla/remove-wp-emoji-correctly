@@ -5,11 +5,11 @@ Plugin URI:         https://selftawt.com/disable-wpemoji-correctly/
 Author:             Rey Sanchez
 Author URI:         https://selftawt.com/about/
 Contributors:       selftawt
-Stable tag:         1.1.2
+Stable tag:         1.2.0
 Tags:               emojis, wpemojis, disable, disable emojis, disable wpemojis
-Requires at least:  6.5
-Tested up to:       6.9
-Requires PHP:       7.4
+Requires at least:  7.0
+Tested up to:       7.2
+Requires PHP:       8.3
 License:            GPL-3.0-or-later
 
 This is the CORRECT WAY to remove or disable the WordPress emojis feature that was added in v4.2.
@@ -44,6 +44,9 @@ TL;DR: Other plugins don't work correctly.
 The goal is to update the code of this plugin until (hopefully) WordPress removes the emojis feature from its core.
 
 == Changelog ==
+
+= 1.2.0 =
+* Bump Wordpress "tested up to" version 7.2.
 
 = 1.1.2 =
 * Bump Wordpress "tested up to" version 6.9.
